@@ -11,7 +11,7 @@
 
 👉 Live Demo
 
-     Deploy link here: 
+     Deploy link here: https://devpulseproject.netlify.app/
 
 ---
 
